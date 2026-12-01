@@ -1,0 +1,14 @@
+{
+  "name": "awesome-ats-resume",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Builds the GitHub Pages copy of the awesome-ats-resume list.",
+  "license": "CC0-1.0",
+  "type": "module",
+  "scripts": {
+    "build:site": "node scripts/build-site.mjs"
+  },
+  "dependencies": {
+    "marked": "^18.4.0"
+  }
+}
