@@ -85,6 +85,7 @@
 - [workhunt.ai resume templates](https://workhunt.ai/resume-templates/) - Six single-column resume layouts, each offered as a PDF download, from the plain Minimal design to the more formal Classic one.
 - [Resume Template - General 2.0, Saint Mary's University of Minnesota](https://careerservices.smumn.edu/resources/resume-template-general-2-0/) - Word (.docx) template that the page describes as a single-column, ATS-friendly layout for any job seeker.
 - [Jake's Resume - Overleaf](https://www.overleaf.com/latex/templates/jakes-resume/syzfjbzwjncs) - Single-column LaTeX resume that compiles to PDF in Overleaf, under the MIT license. Use it only if you are comfortable editing LaTeX.
+- [ATS-Proof Resume Templates](https://github.com/Martin-99666/ats-proof-resume-templates) - Single-column Markdown, LaTeX, and print HTML-to-PDF resume templates tested against Workday, Greenhouse, Lever, and Taleo, under the MIT license.
 
 ## Keyword research
 
